@@ -24,7 +24,7 @@ pip install pyang
 
 ## الكلمات اللي بتضيفها
 
-**1030 عنصراً عربياً** (الدوال: 1025، الثوابت: 5).
+**1015 عنصراً عربياً** (الدوال: 1010، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -354,21 +354,6 @@ pip install pyang
 | `بيانج_بلوجينس_سيد_سيد_ملف_نص_إلى_وينت_64` | `pyang.plugins.sid.SidFile.str_to_uint64` | دالة |
 | `بيانج_بلوجينس_سيد_سيد_ملف_وبجراد_سيد_ملف_فورمات` | `pyang.plugins.sid.SidFile.upgrade_sid_file_format` | دالة |
 | `بيانج_بلوجينس_سيد_سيد_ملف_يملك_يانج_بيانات_يكستينسيون` | `pyang.plugins.sid.SidFile.has_yang_data_extension` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_بيانج_بلوجين_ينيت` | `pyang.plugins.sample-xml-skeleton.pyang_plugin_init` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_اوتبوت_فورمات` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_output_format` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_كوبيس` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_copies` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_وبتس` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_opts` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_انيكسمل` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.anyxml` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_بروسيس_تشيلدرين` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.process_children` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_عينة_يليمينت` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.sample_element` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_قائمة` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.list` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_قائمة_كومينت` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.list_comment` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_كونتينير` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.container` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_ليف` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.leaf` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_ليف_قائمة` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.leaf_list` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_يجنور` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.ignore` | دالة |
-| `بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_يميت` | `pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.emit` | دالة |
 | `بيانج_بلوجينس_كابابيليتي_بيانج_بلوجين_ينيت` | `pyang.plugins.capability.pyang_plugin_init` | دالة |
 | `بيانج_بلوجينس_كابابيليتي_كابابيليتي_بلوجين` | `pyang.plugins.capability.CapabilityPlugin` | دالة |
 | `بيانج_بلوجينس_كابابيليتي_كابابيليتي_بلوجين_أضف_اوتبوت_فورمات` | `pyang.plugins.capability.CapabilityPlugin.add_output_format` | دالة |

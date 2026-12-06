@@ -1,0 +1,193 @@
+{
+ "lib": "pyang",
+ "top": "pyang",
+ "roots": [
+  "pyang"
+ ],
+ "title": "مكتبة pyang — مكتبة pyang للغة APL للغة APL",
+ "funcs": 1010,
+ "consts": 5,
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_بيانج_بلوجين_ينيت",
+   "path": "pyang.plugins.sample-xml-skeleton.pyang_plugin_init"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_اوتبوت_فورمات",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_output_format"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_كوبيس",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_copies"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_أضف_وبتس",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.add_opts"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_انيكسمل",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.anyxml"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_بروسيس_تشيلدرين",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.process_children"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_عينة_يليمينت",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.sample_element"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_قائمة",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.list"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_قائمة_كومينت",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.list_comment"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_كونتينير",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.container"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_ليف",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.leaf"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_ليف_قائمة",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.leaf_list"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_يجنور",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.ignore"
+  },
+  {
+   "name": "بيانج_بلوجينس_عينة_كسمل_سكيليتون_عينة_XML_سكيليتون_بلوجين_يميت",
+   "path": "pyang.plugins.sample-xml-skeleton.SampleXMLSkeletonPlugin.emit"
+  }
+ ],
+ "mods": [
+  "pyang.context",
+  "pyang.context.Context",
+  "pyang.error",
+  "pyang.error.Position",
+  "pyang.grammar",
+  "pyang.hello",
+  "pyang.hello.Capability",
+  "pyang.hello.HelloParser",
+  "pyang.plugin",
+  "pyang.plugin.PyangPlugin",
+  "pyang.plugins.bbf",
+  "pyang.plugins.bbf.BBFPlugin",
+  "pyang.plugins.capability",
+  "pyang.plugins.capability.CapabilityPlugin",
+  "pyang.plugins.check_update",
+  "pyang.plugins.check_update.CheckUpdatePlugin",
+  "pyang.plugins.depend",
+  "pyang.plugins.depend.DependPlugin",
+  "pyang.plugins.flatten",
+  "pyang.plugins.flatten.FlattenPlugin",
+  "pyang.plugins.identifiers",
+  "pyang.plugins.identifiers.IdentifiersPlugin",
+  "pyang.plugins.ieee",
+  "pyang.plugins.ieee.IEEEPlugin",
+  "pyang.plugins.ietf",
+  "pyang.plugins.ietf.IETFPlugin",
+  "pyang.plugins.jsonxsl",
+  "pyang.plugins.jsonxsl.JsonXslPlugin",
+  "pyang.plugins.jstree",
+  "pyang.plugins.jstree.JSTreePlugin",
+  "pyang.plugins.jtox",
+  "pyang.plugins.jtox.JtoXPlugin",
+  "pyang.plugins.lint",
+  "pyang.plugins.lint.LintPlugin",
+  "pyang.plugins.mef",
+  "pyang.plugins.mef.MEFPlugin",
+  "pyang.plugins.metadata",
+  "pyang.plugins.name",
+  "pyang.plugins.name.NamePlugin",
+  "pyang.plugins.omni",
+  "pyang.plugins.omni.OmniPlugin",
+  "pyang.plugins.restconf",
+  "pyang.plugins.sid",
+  "pyang.plugins.sid.SidFile",
+  "pyang.plugins.sid.SidPlugin",
+  "pyang.plugins.smi",
+  "pyang.plugins.structure",
+  "pyang.plugins.threegpp",
+  "pyang.plugins.threegpp.THREEGPPlugin",
+  "pyang.plugins.tree",
+  "pyang.plugins.tree.TreePlugin",
+  "pyang.plugins.uml",
+  "pyang.plugins.uml.UMLPlugin",
+  "pyang.plugins.uml.uml_emitter",
+  "pyang.repository",
+  "pyang.repository.FileRepository",
+  "pyang.repository.Repository",
+  "pyang.scripts.json2xml",
+  "pyang.scripts.json2xml.Translator",
+  "pyang.scripts.pyang_tool",
+  "pyang.scripts.yang2html",
+  "pyang.statements",
+  "pyang.statements.ModSubmodStatement",
+  "pyang.statements.Statement",
+  "pyang.syntax",
+  "pyang.transforms.edit",
+  "pyang.transforms.edit.EditPlugin",
+  "pyang.translators.dsdl",
+  "pyang.translators.dsdl.DSDLPlugin",
+  "pyang.translators.dsdl.HybridDSDLSchema",
+  "pyang.translators.dsdl.Patch",
+  "pyang.translators.schemanode",
+  "pyang.translators.schemanode.SchemaNode",
+  "pyang.translators.yang",
+  "pyang.translators.yang.YANGPlugin",
+  "pyang.translators.yin",
+  "pyang.translators.yin.YINPlugin",
+  "pyang.types",
+  "pyang.types.BinaryTypeSpec",
+  "pyang.types.BitTypeSpec",
+  "pyang.types.BitsTypeSpec",
+  "pyang.types.BooleanTypeSpec",
+  "pyang.types.Decimal64TypeSpec",
+  "pyang.types.EmptyTypeSpec",
+  "pyang.types.EnumTypeSpec",
+  "pyang.types.EnumerationTypeSpec",
+  "pyang.types.IdentityrefTypeSpec",
+  "pyang.types.InstanceIdentifierTypeSpec",
+  "pyang.types.IntTypeSpec",
+  "pyang.types.LeafrefTypeSpec",
+  "pyang.types.LengthTypeSpec",
+  "pyang.types.PathTypeSpec",
+  "pyang.types.PatternTypeSpec",
+  "pyang.types.RangeTypeSpec",
+  "pyang.types.StringTypeSpec",
+  "pyang.types.TypeSpec",
+  "pyang.types.UnionTypeSpec",
+  "pyang.types.XSDPattern",
+  "pyang.util",
+  "pyang.xpath",
+  "pyang.xpath_lexer",
+  "pyang.xpath_lexer.XPathLexer",
+  "pyang.xpath_parser",
+  "pyang.yacc",
+  "pyang.yacc.Grammar",
+  "pyang.yacc.LRGeneratedTable",
+  "pyang.yacc.LRParser",
+  "pyang.yacc.LRTable",
+  "pyang.yacc.MiniProduction",
+  "pyang.yacc.ParserReflect",
+  "pyang.yacc.PlyLogger",
+  "pyang.yacc.Production",
+  "pyang.yacc.YaccProduction",
+  "pyang.yang_parser",
+  "pyang.yang_parser.YangParser",
+  "pyang.yang_parser.YangTokenizer",
+  "pyang.yin_parser",
+  "pyang.yin_parser.Element",
+  "pyang.yin_parser.YinParser"
+ ]
+}

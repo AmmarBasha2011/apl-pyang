@@ -1,20 +1,20 @@
 {
-  "name": "pyang",
-  "package": "pyang",
-  "version": "1.0.0",
-  "title": "مكتبة pyang — مكتبة pyang للغة APL للغة APL",
-  "description": "مكتبة pyang للغة APL. كلمات عربية للغة APL تلف حزمة pyang.",
-  "entry": "pyang_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyang"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyang"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyang"
+ "name": "pyang",
+ "package": "pyang",
+ "version": "1.0.0",
+ "title": "مكتبة pyang للغة APL",
+ "description": "مكتبة pyang للغة APL. كلمات عربية للغة APL تلف حزمة pyang.",
+ "entry": "pyang_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyang"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyang"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyang"
 }
